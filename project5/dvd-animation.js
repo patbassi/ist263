@@ -5,8 +5,8 @@ const button = document.getElementById("continue-btn");
 let x = 100;
 let y = 100;
 
-let dx = 3;
-let dy = 3;
+let dx = 2;
+let dy = 2;
 
 function changeColor() {
     const colors = [
