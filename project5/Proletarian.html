@@ -29,7 +29,36 @@
   flex-direction: row-reverse;
   padding: 20px;
  }
+ @media (max-width: 500px) {
+
+            .navigation {
+                grid-template-columns: 1fr;
+                justify-items: center;
+            }
+
+            .nav-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            }
+
+            .nav-logos {
+                justify-content: center;
+            }
+
+            .content {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
+        <script>
+        function toggleTheme() {
+  document.body.classList.toggle("light-mode");
+}
+
+
+    </script>
 </head>
 
 <body>
@@ -76,6 +105,7 @@
     </header>
 
 <main>
+  <button onclick="toggleTheme()">Toggle Dark/Light Mode</button>
   <section class="content">
     <div class="uno">
   <img src="../images/climb.png" alt="climbing pic">

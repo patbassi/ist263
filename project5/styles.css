@@ -10,7 +10,9 @@
             background-color: #455565;
         }
 
-
+    .light-mode {
+  background-color: white;
+}
         /* BANNER */
 
         .banner {

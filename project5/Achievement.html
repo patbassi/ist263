@@ -101,7 +101,7 @@ img {
 
 }
 
-@media (max-width: 550px) {
+@media (max-width: 500px) {
 
     .card {
         grid-template-columns: 1fr;
@@ -130,6 +130,12 @@ img {
     .layout {
         padding: 10px;
     }
+    .nav-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            }
 
 }
 
@@ -176,6 +182,12 @@ img {
 
 }
         </style>
+            <script>
+        function toggleTheme() {
+  document.body.classList.toggle("light-mode");
+}
+
+    </script>
 </head>
 
 <body>
@@ -220,7 +232,7 @@ img {
     </header>
     <main>
 <div class="layout">
-
+<button onclick="toggleTheme()">Toggle Dark/Light Mode</button>
 
             <section class="content">
 

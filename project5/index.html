@@ -101,7 +101,10 @@
             }
 
             .nav-links {
-                justify-content: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
             }
 
             .nav-logos {
@@ -146,8 +149,15 @@
             background-color: #5b92e5;
             border: none;
         }
+
         
     </style>
+    <script>
+        function toggleTheme() {
+  document.body.classList.toggle("light-mode");
+}
+
+    </script>
 </head>
 
 
@@ -195,6 +205,7 @@
     </header>
     <main>
         <div class="layout">
+            <button onclick="toggleTheme()">Toggle Dark/Light Mode</button>
 
             <!-- LEFT  -->
             <div class="sidebar">
